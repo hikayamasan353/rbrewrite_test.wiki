@@ -6,13 +6,20 @@ Original RouteBuilder was treating everything as freeobj. Here, everything has i
 ``
 ### New code
 With Route
+
 .Comment UIbwvee$Chr(44) ttwowvs$Chr(44) voe]$Chr(13)$Chr(10)ubowo820$Chr(44).... vowjjs$Chr(44) 53$Chr(13)$Chr(10)ABCDO
+
 .Change 1
+
 .Gauge 1435
+
 .Image 
 .RunInterval 1;-5;5;10;
+
 .Height 4
+
 .LightDirection 10;2
+
 
 ## With Structure
 ### Old code
