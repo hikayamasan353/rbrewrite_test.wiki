@@ -5,7 +5,7 @@ Original RouteBuilder was treating everything as freeobj. Here, everything has i
 ### Old code
 ``
 ### New code
-`With Route
+With Route
 .Comment UIbwvee$Chr(44) ttwowvs$Chr(44) voe]$Chr(13)$Chr(10)ubowo820$Chr(44).... vowjjs$Chr(44) 53$Chr(13)$Chr(10)ABCDO
 .Change 1
 .Gauge 1435
@@ -13,13 +13,12 @@ Original RouteBuilder was treating everything as freeobj. Here, everything has i
 .RunInterval 1;-5;5;10;
 .Height 4
 .LightDirection 10;2
-`
 
 ## With Structure
 ### Old code
 ``
 ### New code
-`With Structure
+With Structure
 
 .Ground(0) , 
 
@@ -96,9 +95,9 @@ Original RouteBuilder was treating everything as freeobj. Here, everything has i
 .Beacon(2) Undefined, 
 With Texture
 
-.Background(0) C:\Users\Hikaru\Pictures\Roblox\RobloxScreenShot20180317_105805686.png, 
+.Background(0) C:\Users\test\Pictures\file1.png, 
 
-.Background(1) C:\Users\Hikaru\Pictures\Roblox\RobloxScreenShot20180421_191924673.png, 
+.Background(1) C:\Users\test\Pictures\file2.png, 
 
 With Cycle
 
@@ -110,4 +109,3 @@ With Cycle
 
 .Rail(1) 3;1;0;2;, 
 
-`
